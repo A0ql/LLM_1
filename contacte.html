@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<title>Contacte - MuntaServ</title>
+</head>
+<body>
+
+<header>
+<h1>MuntaServ</h1>
+<nav>
+<ul>
+<li><a href="index.html">Inici</a></li>
+<li><a href="informacio.html">Informació</a></li>
+<li><a href="contacte.html">Contacte</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+
+<h2>Contacte</h2>
+
+<section>
+<h3>On som</h3>
+<address>
+MuntaServ<br>
+Carrer de la Indústria 45<br>
+08025 Barcelona<br>
+Telèfon: <a href="tel:+34930000000">93 000 00 00</a><br>
+Correu: <a href="mailto:info@muntaserv.example">info@muntaserv.example</a>
+</address>
+<p>Atenem de dilluns a divendres de 9:00 a 17:00.</p>
+</section>
+
+<section>
+<h3>Escriu-nos</h3>
+<p>Només per a empreses. Al missatge posa el nom de l'empresa i quin servidor necessiteu.</p>
+
+<form action="#" method="post">
+<fieldset>
+<legend>Formulari de contacte</legend>
+
+<p>
+<label for="nom">Nom</label><br>
+<input type="text" id="nom" name="nom" required>
+</p>
+
+<p>
+<label for="email">Correu electrònic</label><br>
+<input type="email" id="email" name="email" required>
+</p>
+
+<p>
+<label for="motiu">Motiu</label><br>
+<select id="motiu" name="motiu" required>
+<option value="">-- Tria --</option>
+<option value="pressupost">Vull un pressupost</option>
+<option value="ampliar">Vull ampliar un servidor</option>
+<option value="garantia">Problema amb la garantia</option>
+<option value="altres">Altres</option>
+</select>
+</p>
+
+<p>
+<label for="missatge">Missatge</label><br>
+<textarea id="missatge" name="missatge" rows="6" cols="40" required></textarea>
+</p>
+
+<p>
+<input type="checkbox" id="acceptar" name="acceptar" required>
+<label for="acceptar">Accepto que guardeu les meves dades per contestar-me</label>
+</p>
+
+<p>
+<button type="submit">Enviar</button>
+</p>
+
+</fieldset>
+</form>
+</section>
+
+</main>
+
+<footer>
+<p>MuntaServ - Carrer de la Indústria 45, Barcelona</p>
+</footer>
+
+</body>
+</html>
